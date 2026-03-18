@@ -1,0 +1,16 @@
+package com.onerivet;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class MainApplication {
+
+	public static void main(String[] args) {
+		
+		SpringApplication.run(MainApplication.class, args);
+		
+        System.out.println("Employee Management JDBC App is running on http://localhost:8080");
+        
+	}
+}
